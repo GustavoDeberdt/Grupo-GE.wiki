@@ -6,6 +6,7 @@ Introdução
 Este documento é o repositório de todos os requisitos Funcionais e não funcionais do nosso projeto.
 
 Funcionalidade
+
 -Registros e logins de usuários. 
 -Publicação de postagens – essas publicações podem conter texto e imagem e o tópico do jogo em questão
 -Seguir outros usuários 
