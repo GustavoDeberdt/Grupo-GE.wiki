@@ -63,10 +63,7 @@ Confiabilidade
 
 Desempenho
 
--O sistema deve ter tempo de resposta o mais curto o possível, usuários procurando times querem que o processo seja rápido e prático para que possam 
-
-jogar o mais rápido o possível, por isso o tempo de busca de equipes deve demorar no máximo 1 minuto. Mesmo procurando ter um tempo de busca o mais curto
- 
+-O sistema deve ter tempo de resposta o mais curto o possível, usuários procurando times querem que o processo seja rápido e prático para que possam jogar o mais rápido o possível, por isso o tempo de busca de equipes deve demorar no máximo 1 minuto. Mesmo procurando ter um tempo de busca o mais curto
 o possível, a pesquisa de times por filtro deve ser precisa, encontrando usuários compatíveis.
  
 -O sistema deve estar online 24 horas por dia, ficando offline somente durante manutenções e erros imprevistos.
