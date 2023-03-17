@@ -31,6 +31,7 @@ Funcionalidade
 
  
 Segurança
+
 -O usuário de autorizar cada ação 
 
 -Os dados e informações pessoais do usuário devem estar criptografados
@@ -41,6 +42,7 @@ Segurança
 
 
 Usabilidade
+
 -Design responsável para computadores, celulares e tablets.
 
 -A navegação deve ser simples e de fácil entendimento 
@@ -51,6 +53,7 @@ Usabilidade
 
 
 Confiabilidade
+
 -Caso haja um vazamento de dados, todos os usuários devem ser comunicados o mais rápido o possível 
 
 -O sistema deve se recuperar o mais rápido o possível de quedas e erros
@@ -59,6 +62,7 @@ Confiabilidade
 
 
 Desempenho
+
 -O sistema deve ter tempo de resposta o mais curto o possível, usuários procurando times querem que o processo seja rápido e prático para que possam 
 
 jogar o mais rápido o possível, por isso o tempo de busca de equipes deve demorar no máximo 1 minuto. Mesmo procurando ter um tempo de busca o mais curto
