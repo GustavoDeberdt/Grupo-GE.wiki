@@ -3,6 +3,7 @@ Especificação Suplementar
 
 
 Introdução
+
 Este documento é o repositório de todos os requisitos Funcionais e não funcionais do nosso projeto.
 
 Funcionalidade
