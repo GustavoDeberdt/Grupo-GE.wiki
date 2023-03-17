@@ -8,16 +8,27 @@ Este documento é o repositório de todos os requisitos Funcionais e não funcio
 Funcionalidade
 
 -Registros e logins de usuários. 
+
 -Publicação de postagens – essas publicações podem conter texto e imagem e o tópico do jogo em questão
+
 -Seguir outros usuários 
+
 -Seguir Tópico de jogos específicos
+
 -Usuários podem curtir e comentar em posts
+
 -Usuários podem buscar posts ou cotas 
+
 -Usuários podem editar configurações de sua conta
+
 -Usuários podem acessar tópico de jogos
+
 -Usuários podem formar equipes
+
 -Usuários podem acessar um chat com outros usuários e equipes
+
 -Autenticação de 2 fatores
+
  
 Segurança
 -O usuário de autorizar cada ação 
